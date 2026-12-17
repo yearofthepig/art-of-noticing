@@ -1,0 +1,890 @@
+{
+  "version": 1,
+  "collection": "The Art of Noticing — Book Year 1",
+  "tasks": [
+    {
+      "task_id": "aon-01",
+      "number": 1,
+      "season": "winter",
+      "source_collection": "52-week challenge",
+      "source_week": 19,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "Ice Crystal Poetry",
+        "task": "Photograph ice crystals – as close as you can get.",
+        "how_to": "Look in the early morning for frozen car roofs, blades of grass, or windowpanes covered in fine ice crystals. Bring your lens as close as possible to reveal the delicate, needle-like structures of the cold while the background fades into icy white-blue.",
+        "or_try": "Write four lines about frost.",
+        "light_question": "Thick wool socks or a cosy hot water bottle—what is your most essential winter accessory?",
+        "deep_question": "Which part of your life currently feels “frozen” or rigid, and simply needs a bit of patience and warmth?",
+        "gratitude": [
+          "Refreshingly clear moment in the cold air:",
+          "Which warm item of clothing saved you:",
+          "A delicious, hot meal:"
+        ]
+      },
+      "de": {
+        "title": "Eiskristall-Poesie",
+        "task": "Fotografiere Eiskristalle – so nah, wie du nur kannst.",
+        "how_to": "Suche am frühen Morgen nach gefrorenen Autodächern, Grashalmen oder Fensterscheiben, die von feinen Eiskristallen überzogen sind. Bring deine Linse so nah wie möglich heran, um die filigranen, nadelartigen Strukturen der Kälte sichtbar zu machen, während der Hintergrund in eisigem Weiß-Blau verblasst.",
+        "or_try": "Schreib vier Zeilen über Frost.",
+        "light_question": "Dicke Wollsocken oder eine kuschelige Wärmflasche – was ist dein wichtigstes Winter-Accessoire?",
+        "deep_question": "Welcher Teil deines Lebens fühlt sich gerade „eingefroren“ oder starr an, und braucht einfach nur etwas Geduld und Wärme?",
+        "gratitude": [
+          "Erfrischend klarer Moment an kalter Luft:",
+          "Welches warme Kleidungsstück rettete dich:",
+          "Ein leckeres, heißes Essen:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-02",
+      "number": 2,
+      "season": "winter",
+      "source_collection": "52-week challenge",
+      "source_week": 22,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Aesthetics of Rest",
+        "task": "Photograph a place that looks like rest.",
+        "how_to": "Photograph a scene radiating pure deceleration—a rumpled bed in soft morning light, a closed journal, or a solitary pillow on an armchair. Use soft focus and muted colours to capture a visual plea for a well-deserved retreat.",
+        "or_try": "Draw your perfect lazy afternoon.",
+        "light_question": "What is your absolute favourite spot for an extensive weekend nap?",
+        "deep_question": "Do you allow yourself true, productivity-free rest breaks, or do you instantly get plagued by a guilty conscience?",
+        "gratitude": [
+          "How many hours of restful sleep you treated yourself to:",
+          "A conscious break that gave new energy:",
+          "A moment where you had to do absolutely nothing:"
+        ]
+      },
+      "de": {
+        "title": "Die Ästhetik der Ruhe",
+        "task": "Fotografiere einen Ort, der nach Ausruhen aussieht.",
+        "how_to": "Fotografiere eine Szene, die pure Entschleunigung ausstrahlt – ein zerwühltes Bett im sanften Morgenlicht, ein zugeschlagenes Journal oder ein einsames Kissen auf dem Sessel. Nutze eine weiche Fokussierung und gedeckte Farben, um das visuelle Plädoyer für den verdienten Rückzug einzufangen.",
+        "or_try": "Zeichne deinen perfekten faulen Nachmittag.",
+        "light_question": "Was ist dein absoluter Lieblingsort für ein ausgiebiges Nickerchen am Wochenende?",
+        "deep_question": "Erlaubst du dir selbst echte, produktivitätsfreie Ruhepausen, oder plagt dich dabei sofort das schlechte Gewissen?",
+        "gratitude": [
+          "Wie viele Stunden erholsamen Schlaf gegönnt:",
+          "Bewusste Pause, die neue Energie schenkte:",
+          "Moment, in dem du gar nichts tun musstest:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-03",
+      "number": 3,
+      "season": "winter",
+      "source_collection": "52-week challenge",
+      "source_week": 24,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Protective Shell",
+        "task": "Photograph warm light indoors while it’s cold outside.",
+        "how_to": "Capture the interplay between the icy outer world and warm refuge, for example by photographing the view through a frosty window pane toward a burning lamp inside. Emphasize the colour split between the cool blue of winter outside and the cosy orange-yellow of your home.",
+        "or_try": "Make a list of five things that keep you warm.",
+        "light_question": "Which thick, cosy book have you set aside for the cold winter days?",
+        "deep_question": "Who or what is currently your biggest emotional refuge in life when the world outside gets harsher?",
+        "gratitude": [
+          "Grateful for feeling secure at home:",
+          "A warming moment on a cold day:",
+          "Hot shower/bath felt like pure luxury:"
+        ]
+      },
+      "de": {
+        "title": "Die schützende Hülle",
+        "task": "Fotografiere warmes Licht drinnen, während es draußen kalt ist.",
+        "how_to": "Fange das Zusammenspiel von eisiger Außenwelt und warmer Zuflucht ein, indem du zum Beispiel den Blick durch eine frostige Scheibe hin zu einer brennenden Lampe drinnen fotografierst. Betone die farbliche Spaltung zwischen dem kühlen Blau des Winters draußen und dem gemütlichen Orange-Gelb deines Zuhauses.",
+        "or_try": "Schreib fünf Dinge auf, die dich warm halten.",
+        "light_question": "Welches dicke, gemütliche Buch hast du dir für die kalten Wintertage vorgenommen?",
+        "deep_question": "Wer oder was ist in deinem Leben aktuell deine größte emotionale Zuflucht, wenn die Welt draußen rauer wird?",
+        "gratitude": [
+          "Für welches Sicherheitsgefühl zu Hause dankbar:",
+          "Ein wärmender Moment an kaltem Tag:",
+          "Heiße Dusche/Bad als puren Luxus empfunden:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-04",
+      "number": 4,
+      "season": "winter",
+      "source_collection": "52-week challenge",
+      "source_week": 45,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Diamond in the Dust",
+        "task": "Photograph an everyday object so it looks like art.",
+        "how_to": "Pick an absolutely mundane everyday object—a paperclip, a fork, or a key—and stage it up close. Use your phone's portrait mode or a very wide aperture to artfully isolate the object so its ordinary shape suddenly looks like modern art.",
+        "or_try": "Write a tiny story told by an everyday object.",
+        "light_question": "Which everyday object in your home is the absolute regular guest that you are constantly looking for?",
+        "deep_question": "How often do you overlook small wonders in daily stress, and how can you sharpen your gaze for the inconspicuous again?",
+        "gratitude": [
+          "Small beauty that caught your eye:",
+          "What quietly made work easier:",
+          "A moment of pausing amidst the routine:"
+        ]
+      },
+      "de": {
+        "title": "Der Diamant im Staub",
+        "task": "Fotografiere einen ganz normalen Gegenstand so, dass er wie Kunst aussieht.",
+        "how_to": "Wähle einen absolut banalen Alltagsgegenstand – eine Büroklammer, eine Gabel oder einen Schlüssel – und inszeniere ihn im extremen Nahbereich. Nutze den Porträtmodus deines Handys oder eine sehr offene Blende, um das Objekt so kunstvoll freizustellen, dass seine alltägliche Form plötzlich wie moderne Kunst wirkt.",
+        "or_try": "Schreib eine Mini-Geschichte, die ein Alltagsgegenstand erzählt.",
+        "light_question": "Welcher Alltagsgegenstand ist in deiner Wohnung der absolute Dauergast, den du ständig suchst?",
+        "deep_question": "Wie oft übersiehst du im Alltagsstress die kleinen Wunder und wie kannst du deinen Blick wieder für das Unscheinbare schärfen?",
+        "gratitude": [
+          "Kleine Schönheit, die ins Auge sprang:",
+          "Was hat ganz unbemerkt Arbeit erleichtert:",
+          "Ein Moment des Innehaltens inmitten der Routine:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-05",
+      "number": 5,
+      "season": "winter",
+      "source_collection": "52-week challenge",
+      "source_week": 26,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Tiny Point on the Horizon",
+        "task": "Photograph a long path with a tiny light at the end.",
+        "how_to": "Photograph a long, straight street, an empty hallway, or a path with a single tiny light glowing at its end. Use the rule of thirds to place the light perfectly so the image tells a visual story of hope, determination, and quiet longing.",
+        "or_try": "Draw the road to one of your dreams.",
+        "light_question": "If you had a time machine: Would you rather peek into your future or spend a week in the past?",
+        "deep_question": "What big goal or dream on the horizon do you have firmly in sight, even if the road there still seems long?",
+        "gratitude": [
+          "What gave fresh courage for your plans:",
+          "Small milestone you reached:",
+          "Grateful for your own perseverance regarding:"
+        ]
+      },
+      "de": {
+        "title": "Der kleine Punkt am Horizont",
+        "task": "Fotografiere einen langen Weg mit einem kleinen Licht am Ende.",
+        "how_to": "Fotografiere eine lange, gerade Straße, einen leeren Flur oder einen Pfad, an dessen Ende ein einzelnes, winziges Licht leuchtet. Nutze die Drittel-Regel, um das Licht perfekt zu platzieren, sodass das Bild eine visuelle Geschichte von Hoffnung, Zielstrebigkeit und leiser Sehnsucht erzählt.",
+        "or_try": "Zeichne den Weg zu einem deiner Träume.",
+        "light_question": "Wenn du eine Zeitmaschine hättest: Würdest du lieber einen Blick in deine Zukunft werfen oder eine Woche in der Vergangenheit verbringen?",
+        "deep_question": "Welches große Ziel oder welchen Traum am Horizont hast du fest im Blick, auch wenn der Weg dorthin noch lang erscheint?",
+        "gratitude": [
+          "Was schenkte neuen Mut für deine Pläne:",
+          "Kleiner Meilenstein, den du erreicht hast:",
+          "Wofür an deiner eigenen Ausdauer dankbar:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-06",
+      "number": 6,
+      "season": "winter",
+      "source_collection": "52-week challenge",
+      "source_week": 27,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Giving Way of Cold",
+        "task": "Photograph the moment ice melts or a drop falls.",
+        "how_to": "Capture the moment when ice begins to break or water droplets fall from melting icicles. Use your phone's burst mode or a fast shutter speed on your camera to freeze the exact moment of the drop falling in mid-air.",
+        "or_try": "Draw a three-panel comic: ice, drip, puddle.",
+        "light_question": "What is your unmistakable, personal sign that winter is emotionally over for you?",
+        "deep_question": "Which inner blockages or old beliefs are slowly starting to thaw and melt for you?",
+        "gratitude": [
+          "What noticeably loosened/eased up:",
+          "Gesture that melted a bit of ice in a relationship:",
+          "A harbinger of spring you sensed:"
+        ]
+      },
+      "de": {
+        "title": "Das Nachgeben der Kälte",
+        "task": "Fotografiere den Moment, in dem Eis schmilzt oder ein Tropfen fällt.",
+        "how_to": "Halte den Moment fest, in dem das Eis zu brechen beginnt oder Wassertropfen von schmelzenden Eiszapfen fallen. Nutze die Serienbildfunktion deines Handys oder eine kurze Verschlusszeit deiner Kamera, um den exakten Augenblick des Tropfens in der Luft einzufrieren.",
+        "or_try": "Zeichne einen Comic in drei Bildern: Eis, Tropfen, Pfütze.",
+        "light_question": "Was ist dein untrügliches, persönliches Zeichen dafür, dass der Winter für dich emotional vorbei ist?",
+        "deep_question": "Welche inneren Blockaden oder alten Überzeugungen beginnen bei dir gerade langsam aufzutauen und zu schmelzen?",
+        "gratitude": [
+          "Was hat sich spürbar gelockert/erleichtert:",
+          "Geste, die kleines Beziehungs-Eis schmolz:",
+          "Ein Frühlingsvorbote, den du erahnt hast:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-07",
+      "number": 7,
+      "season": "spring",
+      "source_collection": "52-week challenge",
+      "source_week": 28,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Outbreak of Life",
+        "task": "Photograph a single bud, really close up.",
+        "how_to": "Look for the very first, still-closed flower buds on trees and isolate a single one in the frame. Use your phone's maximum zoom or an open aperture on your camera to turn the background into a velvety green-grey against which the bud stands out razor-sharp.",
+        "or_try": "Stick in a small leaf or petal you found.",
+        "light_question": "Which spring flower do you look forward to the most every single year?",
+        "deep_question": "What new idea or project is slumbering inside you, just waiting for the right moment to burst open?",
+        "gratitude": [
+          "A small sign of hope that lifted your spirits:",
+          "Fresh energy you felt:",
+          "What you started with joyful anticipation:"
+        ]
+      },
+      "de": {
+        "title": "Der Ausbruch des Lebens",
+        "task": "Fotografiere eine einzige Knospe, ganz aus der Nähe.",
+        "how_to": "Suche nach den allerersten, noch geschlossenen Blütenknospen an den Bäumen und isoliere eine einzige davon im Bild. Nutze den maximalen Zoom deines Handys oder eine offene Blende an deiner Kamera, um den Hintergrund in ein samtiges Grün-Grau zu verwandeln, vor dem die Knospe messerscharf emporragt.",
+        "or_try": "Kleb ein kleines Blatt oder Blütenblatt ein, das du gefunden hast.",
+        "light_question": "Auf welche Frühlingsblume freust du dich jedes Jahr am allermeisten?",
+        "deep_question": "Welche neue Idee oder welches Projekt schlummert in dir und wartet nur auf den richtigen Moment, um aufzubrechen?",
+        "gratitude": [
+          "Kleines Zeichen der Hoffnung als Beflügelung:",
+          "Frische Energie, die du gespürt hast:",
+          "Was hast du voller Vorfreude begonnen:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-08",
+      "number": 8,
+      "season": "spring",
+      "source_collection": "52-week challenge",
+      "source_week": 29,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "Blooming in Backlight",
+        "task": "Photograph leaves with the sun shining through them.",
+        "how_to": "Position yourself so the low spring sun shines directly from behind through young, bright green leaves or blossoms. Let the light frame the edges of the leaves in gold and capture the glowing, joyful feeling of a perfect spring morning.",
+        "or_try": "Write a short poem to the spring sun.",
+        "light_question": "Sunglasses out or jacket unzipped—what is your first action when it hits above 15°C (60°F)?",
+        "deep_question": "What gives you the most vitality right now, and how can you ensure you integrate more of it into your daily life?",
+        "gratitude": [
+          "How many minutes of sun on your face you enjoyed:",
+          "Energetic moment over the past few days:",
+          "Who gave you energy through their positive vibe:"
+        ]
+      },
+      "de": {
+        "title": "Das Erblühen im Gegenlicht",
+        "task": "Fotografiere Blätter, durch die die Sonne scheint.",
+        "how_to": "Positioniere dich so, dass die tief stehende Frühlingssonne direkt von hinten durch junge, hellgrüne Blätter oder Blüten scheint. Lass das Licht die Ränder der Blätter golden säumen und fange das überstrahlte, lebensfrohe Gefühl eines perfekten Frühlingsmorgens ein.",
+        "or_try": "Schreib ein kurzes Gedicht an die Frühlingssonne.",
+        "light_question": "Sonnenbrille raus oder Jacke auf – was ist deine erste Amtshandlung bei über 15 Grad?",
+        "deep_question": "Was gibt dir aktuell die meiste Lebenskraft und wie kannst du dafür sorgen, mehr davon in deinen Alltag zu integrieren?",
+        "gratitude": [
+          "Wie viele Minuten Sonne im Gesicht genossen:",
+          "Energetischer Moment der vergangenen Tage:",
+          "Wer schenkte dir Energie durch positive Art:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-09",
+      "number": 9,
+      "season": "spring",
+      "source_collection": "52-week challenge",
+      "source_week": 30,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Order of Growth",
+        "task": "Find a pattern in nature and photograph it straight on.",
+        "how_to": "Look for patterns in awakening nature, such as the perfect symmetry of a freshly opened flower or the even lines of a field. Align your camera exactly perpendicular to the subject to reveal the fascinating, mathematical beauty of nature in daily life.",
+        "or_try": "Draw a pattern you found, line by line.",
+        "light_question": "When gardening or caring for houseplants: Are you Team “Green Thumb” or Team “Survival Battle”?",
+        "deep_question": "How do you manage to maintain your inner order and calm amidst daily growth and bustle?",
+        "gratitude": [
+          "A structure/routine that gave support:",
+          "A beautiful pattern noticed in daily life:",
+          "Grateful for (order or chaos) regarding:"
+        ]
+      },
+      "de": {
+        "title": "Die Ordnung des Wachstums",
+        "task": "Finde ein Muster in der Natur und fotografiere es ganz gerade von vorn.",
+        "how_to": "Such nach Mustern in der erwachenden Natur, wie der perfekten Symmetrie einer frisch geöffneten Blüte oder den gleichmäßigen Linien eines Feldes. Richte deine Kamera exakt rechtwinklig zum Motiv aus, um die faszinierende, mathematische Schönheit der Natur im Alltag sichtbar zu machen.",
+        "or_try": "Zeichne ein Muster nach, das du entdeckt hast.",
+        "light_question": "Bist du beim Gärtnern oder bei Zimmerpflanzen eher Team „Grüner Daumen“ oder Team „Überlebenskampf“?",
+        "deep_question": "Wie schaffst du es, inmitten des täglichen Wachstums und Trubels deine innere Ordnung und Ruhe zu bewahren?",
+        "gratitude": [
+          "Eine Struktur/Routine, die Halt gab:",
+          "Ein schönes Muster im Alltag aufgefallen:",
+          "Wofür dankbar (Ordnung oder Chaos):"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-10",
+      "number": 10,
+      "season": "spring",
+      "source_collection": "52-week challenge",
+      "source_week": 31,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Soft Awakening",
+        "task": "Collect soft pastel colours with your camera.",
+        "how_to": "Hunt for delicate pastel tones this week—the pale pink of cherry blossoms, the soft yellow of daffodils, or a light blue spring sky. Avoid harsh shadows by photographing on a lightly overcast day to convey the gentle, innocent aesthetic of this colour palette.",
+        "or_try": "Collect pastel scraps – paper, wrappers, tickets – and stick them in.",
+        "light_question": "If your personality were a spring colour—which one would it be this week?",
+        "deep_question": "In which area of your life can you be softer and more forgiving with yourself over the coming days?",
+        "gratitude": [
+          "Gentle, quiet moment that deeply touched you:",
+          "What you got done without any pressure:",
+          "Grateful for your own empathy regarding:"
+        ]
+      },
+      "de": {
+        "title": "Das weiche Erwachen",
+        "task": "Sammle zarte Pastellfarben mit deiner Kamera.",
+        "how_to": "Jage diese Woche nach zarten Pastelltönen – dem blassen Rosa von Kirschblüten, dem soften Gelb von Narzissen oder einem hellblauen Frühlingshimmel. Vermeide harte Schatten, indem du an einem leicht bewölkten Tag fotografierst, um die sanfte, unschuldige Ästhetik dieser Farbwelt perfekt zu transportieren.",
+        "or_try": "Sammle pastellfarbene Schnipsel – Papier, Verpackungen, Tickets – und kleb sie ein.",
+        "light_question": "Wenn deine Persönlichkeit eine Frühlingsfarbe wäre – welche wäre es diese Woche?",
+        "deep_question": "In welchem Bereich deines Lebens darfst du in den kommenden Tagen sanfter und nachsichtiger mit dir selbst umgehen?",
+        "gratitude": [
+          "Zarter, leiser Moment, der tief berührte:",
+          "Was konntest du ganz ohne Druck erledigen:",
+          "Wofür dankbar bei eigener Empathie:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-11",
+      "number": 11,
+      "season": "spring",
+      "source_collection": "52-week challenge",
+      "source_week": 33,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "Looking into the Sky",
+        "task": "Lie on your back and photograph straight up into the sky.",
+        "how_to": "Lie flat on a lawn or park floor and photograph straight up through the fresh canopy of leaves or blooming branches into the sky. Use this extreme low angle (worm's-eye view) to make the world around you seem huge, protective, and full of majestic power.",
+        "or_try": "Draw the shapes you see in the clouds.",
+        "light_question": "When was the last time you just lay in the grass watching clouds drift by?",
+        "deep_question": "When you look at your current problems from a bird's-eye view—how important and big are they really?",
+        "gratitude": [
+          "New, liberating perspective on a challenge:",
+          "Feeling of carefree childhood:",
+          "Grateful on this beautiful earth for:"
+        ]
+      },
+      "de": {
+        "title": "Der Blick in den Himmel",
+        "task": "Leg dich auf den Rücken und fotografiere nach oben in den Himmel.",
+        "how_to": "Lege dich flach auf eine Wiese oder einen Parkboden und fotografiere senkrecht nach oben durch das frische Blätterdach oder blühende Zweige hindurch in den Himmel. Nutze diese extreme Froschperspektive, um die Welt um dich herum riesig, schützend und voller majestätischer Kraft wirken zu lassen.",
+        "or_try": "Zeichne die Formen, die du in den Wolken siehst.",
+        "light_question": "Wann bist du das letzte Mal einfach so im Gras gelegen und hast den Wolken beim Vorbeiziehen zugesehen?",
+        "deep_question": "Wenn du deine aktuellen Probleme aus der Vogelperspektive betrachtest – wie wichtig und groß sind sie dann wirklich noch?",
+        "gratitude": [
+          "Neue, befreiende Perspektive auf Herausforderung:",
+          "Gefühl von unbeschwerter Kindheit:",
+          "Wofür auf dieser schönen Erde dankbar:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-12",
+      "number": 12,
+      "season": "spring",
+      "source_collection": "52-week challenge",
+      "source_week": 34,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The First Step",
+        "task": "Photograph your feet just as you set off.",
+        "how_to": "Photograph your own feet in the middle of setting off—stepping onto a new forest path, on a train platform edge, or leaving the house. Use slight motion blur or a low camera position to capture the determination and momentum of heading out.",
+        "or_try": "Draw a little map of where your feet took you.",
+        "light_question": "If you had to learn a new hobby or language today—what would you choose?",
+        "deep_question": "What courageous step forward requires your full attention right now, and what is still holding you back?",
+        "gratitude": [
+          "Moment of courage you're proud of:",
+          "An exciting new spark this week:",
+          "Who or what encouraged you:"
+        ]
+      },
+      "de": {
+        "title": "Der erste Schritt",
+        "task": "Fotografiere deine Füße in dem Moment, in dem du losgehst.",
+        "how_to": "Fotografiere deine eigenen Füße mitten im Aufbruch – beim Betreten eines neuen Pfades im Wald, an einer Bahnsteigkante oder beim Verlassen des Hauses. Nutze eine leichte Bewegungsunschärfe oder einen tiefen Kamerapunkt, um die Entschlossenheit und die Dynamik des Losziehens einzufangen.",
+        "or_try": "Zeichne eine kleine Karte von dem Weg, den deine Füße gegangen sind.",
+        "light_question": "Wenn du heute ein neues Hobby oder eine neue Sprache lernen müsstest – was würdest du wählen?",
+        "deep_question": "Welcher mutige Schritt nach vorn erfordert gerade deine ganze Aufmerksamkeit, und was hält dich noch zurück?",
+        "gratitude": [
+          "Moment des Mutes, auf den du stolz bist:",
+          "Ein spannender neuer Impuls diese Woche:",
+          "Wer oder was hat dich ermutigt:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-13",
+      "number": 13,
+      "season": "spring",
+      "source_collection": "52-week challenge",
+      "source_week": 36,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Sea of Colours",
+        "task": "Get so close to flowers that all you can see is colour.",
+        "how_to": "Plunge with your camera or smartphone into the middle of a blooming garden bed or bush so the entire viewfinder consists only of colours and petals. Use the closest possible distance to create an abstract, colour-intense painting of pure spring abundance.",
+        "or_try": "Colour a whole page in flower colours.",
+        "light_question": "If you could decorate your home with endless flowers—which corner of the room would bloom first?",
+        "deep_question": "In which areas of your life can you currently enjoy absolute abundance and satisfaction?",
+        "gratitude": [
+          "Which colourful view made you happy:",
+          "A compliment you were able to pass along:",
+          "A feeling of pure richness in your heart:"
+        ]
+      },
+      "de": {
+        "title": "Das Meer der Farben",
+        "task": "Geh so nah an Blumen heran, dass nur noch Farbe zu sehen ist.",
+        "how_to": "Tauche mit deiner Kamera oder deinem Smartphone mitten in ein blühendes Beet oder einen blühenden Busch ein, sodass das gesamte Sucherfeld nur noch aus Farben und Blütenblättern besteht. Nutze die geringstmögliche Distanz, um ein abstraktes, farbintensives Gemälde der reinen Frühlingsfülle zu erschaffen.",
+        "or_try": "Mal eine ganze Seite in Blumenfarben aus.",
+        "light_question": "Wenn du dein Zuhause mit unendlich vielen Blumen dekorieren könntest – welche Raumecke würde zuerst erblühen?",
+        "deep_question": "In welchen Bereichen deines Lebens darfst du dich gerade über absolute Fülle und Zufriedenheit freuen?",
+        "gratitude": [
+          "Welcher bunte Anblick machte dich glücklich:",
+          "Ein Kompliment, das du weiterschenken konntest:",
+          "Ein Gefühl von purem Reichtum im Herzen:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-14",
+      "number": 14,
+      "season": "summer",
+      "source_collection": "52-week challenge",
+      "source_week": 1,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "Tamed Sunbeams",
+        "task": "Hang a thin cloth over a window and photograph the soft light.",
+        "how_to": "On a hot afternoon, hang a light cloth or semi-transparent curtain in front of the window to transform the glaring summer light into a soft, warm glow. Capture how the gentle light rays dance like golden threads across your furniture or floor—use your camera's manual focus or tap the brightest light on your phone to mysteriously darken the surroundings.",
+        "or_try": "Describe the light in your room in three sentences.",
+        "light_question": "What is your absolute favourite ice cream flavour that instantly triggers the feeling of summer vacation for you?",
+        "deep_question": "Where in your life can there be a bit more lightness right now, and how can you radically take off the pressure?",
+        "gratitude": [
+          "The warmest feeling in my stomach this week was:",
+          "Most refreshing drink/fruit:",
+          "A carefree moment outdoors:"
+        ]
+      },
+      "de": {
+        "title": "Gezähmte Sonnenstrahlen",
+        "task": "Häng ein dünnes Tuch vors Fenster und fotografiere das weiche Licht.",
+        "how_to": "Hänge an einem heißen Nachmittag ein leichtes Tuch oder einen halbtransparenten Vorhang vor das Fenster, um das gleißende Sommerlicht in ein weiches, warmes Leuchten zu verwandeln. Fange ein, wie die sanften Lichtstrahlen wie goldene Fäden über deine Möbel oder den Boden tanzen – nutze den manuellen Fokus deiner Kamera oder tippe auf dem Handy das hellste Licht an, um die Umgebung geheimnisvoll abzudunkeln.",
+        "or_try": "Beschreib das Licht in deinem Zimmer in drei Sätzen.",
+        "light_question": "Welches ist deine absolute Lieblings-Eissorte und triggert bei dir sofort das Gefühl von Sommerferien?",
+        "deep_question": "Wo in deinem Leben darf es gerade etwas mehr Leichtigkeit geben und wie kannst du rigoros Druck herausnehmen?",
+        "gratitude": [
+          "Das wärmste Gefühl im Bauch hatte ich bei:",
+          "Erfrischendstes Getränk/Obst:",
+          "Ein unbeschwerter Moment im Freien:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-15",
+      "number": 15,
+      "season": "summer",
+      "source_collection": "52-week challenge",
+      "source_week": 2,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "Silhouettes of Longing",
+        "task": "Photograph something as a black outline against the evening sky.",
+        "how_to": "Position a subject—a plant, a person, or a striking object—directly against the burning evening sky of the golden hour. Deliberately adjust the exposure of your camera or smartphone to the bright sky, turning your main subject into a deep black, sharply outlined silhouette in front of a sea of colour.",
+        "or_try": "Cut a silhouette out of dark paper and stick it in.",
+        "light_question": "Which song is your undisputed road trip classic that you just have to sing along to out loud in the car?",
+        "deep_question": "If your longing were a compass, in which direction or toward which life goal is the needle currently pointing?",
+        "gratitude": [
+          "Colourful moment in the sky:",
+          "Small break that felt like vacation:",
+          "Grateful for the sun/warmth regarding:"
+        ]
+      },
+      "de": {
+        "title": "Schattenrisse der Sehnsucht",
+        "task": "Fotografiere etwas als schwarzen Umriss vor dem Abendhimmel.",
+        "how_to": "Positioniere ein Motiv – eine Pflanze, eine Person oder ein markantes Objekt – direkt gegen den brennenden Abendhimmel der goldenen Stunde. Stelle die Belichtung deiner Kamera oder deines Smartphones ganz bewusst auf den hellen Himmel ein, sodass dein Hauptmotiv zu einer tiefschwarzen, scharf umrissenen Silhouette vor einem Farbenmeer wird.",
+        "or_try": "Schneide eine Silhouette aus dunklem Papier aus und kleb sie ein.",
+        "light_question": "Welches Lied ist dein ungeschlagener Roadtrip-Klassiker, bei dem du im Auto laut mitsingen musst?",
+        "deep_question": "Wenn deine Sehnsucht ein Kompass wäre – in welche Richtung oder zu welchem Lebensziel zeigt die Nadel aktuell?",
+        "gratitude": [
+          "Farbenfroher Moment am Himmel:",
+          "Kleine Auszeit, die sich wie Urlaub anfühlt:",
+          "Wofür dankbar bei Sonne/Wärme:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-16",
+      "number": 16,
+      "season": "summer",
+      "source_collection": "52-week challenge",
+      "source_week": 3,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Dance of the Drops",
+        "task": "Photograph raindrops after a summer shower, really close up.",
+        "how_to": "After a sudden summer rain, search for glistening raindrops on leaves or windowpanes. Use the macro lens or the extreme close-up range of your phone to sharply capture the reflection of the world in a single tiny raindrop while the rest melts into soft bokeh.",
+        "or_try": "Write down five sounds of summer rain.",
+        "light_question": "Rain in summer: Would you rather curl up inside with a book or run outside barefoot?",
+        "deep_question": "In which situation are you currently finding it difficult to give up control, and how can you step more into trust?",
+        "gratitude": [
+          "What cooled you down comfortably:",
+          "A worry that cleared up quickly:",
+          "A scent you loved:"
+        ]
+      },
+      "de": {
+        "title": "Der Tanz der Tropfen",
+        "task": "Fotografiere Regentropfen nach einem Sommerregen, ganz aus der Nähe.",
+        "how_to": "Suche nach einem plötzlichen Sommerregen nach den glitzernden Wassertropfen auf Blättern oder an Fensterscheiben. Nutze das Makro-Objektiv oder den extremen Nahbereich deines Handys, um die Spiegelung der Welt in einer einzigen, winzigen Wasserträne scharf einzufangen, während der Rest im sanften Bokeh verschwimmt.",
+        "or_try": "Schreib fünf Geräusche von Sommerregen auf.",
+        "light_question": "Regen im Sommer: Lieber drinnen mit einem Buch verkrümeln oder barfuß nach draußen laufen?",
+        "deep_question": "In welcher Situation fällt es dir aktuell schwer, die Kontrolle abzugeben, und wie kannst du mehr ins Vertrauen gehen?",
+        "gratitude": [
+          "Was hat dich angenehm abgekühlt:",
+          "Sorge, die sich schnell verzogen hat:",
+          "Ein Geruch, den du geliebt hast:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-17",
+      "number": 17,
+      "season": "summer",
+      "source_collection": "52-week challenge",
+      "source_week": 7,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Fullness of Life",
+        "task": "Photograph fruit or flowers so close you can almost taste them.",
+        "how_to": "Visit a weekly market or a garden and focus closely on the plump, rich colours of ripe fruit or vibrant flowers. Use a wide aperture (low f-number) or portrait mode to render the texture of a single strawberry or sunflower so sharply that you can almost taste it on your tongue.",
+        "or_try": "Write a recipe for your perfect summer day.",
+        "light_question": "What dish tastes ten times better in summer than during the rest of the year?",
+        "deep_question": "In what way are you currently nourishing your senses—are you taking enough time for the pleasures of life?",
+        "gratitude": [
+          "A taste experience as a highlight:",
+          "Visual explosion of colour in daily life:",
+          "What felt wonderfully uncomplicated:"
+        ]
+      },
+      "de": {
+        "title": "Die Fülle des Lebens",
+        "task": "Fotografiere Obst oder Blumen so nah, dass man sie fast schmecken kann.",
+        "how_to": "Besuche einen Wochenmarkt oder einen Garten und fokussiere dich ganz nah auf die prallen, satten Farben von reifem Obst oder leuchtenden Blumen. Nutze die offene Blende (kleine Blendenzahl) oder den Porträtmodus, um die Textur einer einzelnen Erdbeere oder Sonnenblume so scharf abzubilden, dass man den Geschmack förmlich auf der Zunge spüren kann.",
+        "or_try": "Schreib ein Rezept für deinen perfekten Sommertag.",
+        "light_question": "Welches Gericht schmeckt im Sommer einfach zehnmal besser als im restlichen Jahr?",
+        "deep_question": "Auf welche Weise nährst du aktuell deine Sinne – nimmst du dir genug Zeit für die Genüsse des Lebens?",
+        "gratitude": [
+          "Ein Geschmackserlebnis als Highlight:",
+          "Visuelle Farbexplosion im Alltag:",
+          "Was fühlte sich herrlich unkompliziert an:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-18",
+      "number": 18,
+      "season": "summer",
+      "source_collection": "52-week challenge",
+      "source_week": 5,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Energy of the Moment",
+        "task": "Photograph something moving – and let it blur.",
+        "how_to": "Try to capture the shimmering energy of a hot summer day by photographing movement with a longer shutter speed or in passing. Let the colours of passing bicycles, swirling dust, or hair blowing in the wind blur into a dynamic, summery painting.",
+        "or_try": "Draw something moving with quick, wild lines.",
+        "light_question": "If you had to travel spontaneously tomorrow without a suitcase, where would the first flight go?",
+        "deep_question": "What small adventure has been waiting far too long to be experienced by you in everyday life?",
+        "gratitude": [
+          "Spontaneous decision that made you happy:",
+          "Who infected you with their energy:",
+          "Small triumph over laziness:"
+        ]
+      },
+      "de": {
+        "title": "Die Energie des Moments",
+        "task": "Fotografiere etwas, das sich bewegt – und lass es ruhig verschwimmen.",
+        "how_to": "Versuche, die flirrende Energie eines heißen Sommertags einzufangen, indem du Bewegung mit einer längeren Belichtungszeit oder im Vorbeigehen fotografierst. Lass die Farben von vorbeiziehenden Fahrrädern, wirbelndem Staub oder im Wind wehenden Haaren zu einem dynamischen, sommerlichen Gemälde verschwimmen.",
+        "or_try": "Zeichne etwas, das sich bewegt, mit schnellen, wilden Linien.",
+        "light_question": "Wenn du morgen spontan und ohne Koffer verreisen müsstest, wohin ginge der erste Flug?",
+        "deep_question": "Welches kleine Abenteuer wartet schon viel zu lange darauf, von dir im Alltag erlebt zu werden?",
+        "gratitude": [
+          "Spontane Entscheidung, die glücklich machte:",
+          "Wer hat dich mit Energie angesteckt:",
+          "Kleiner Triumph über Bequemlichkeit:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-19",
+      "number": 19,
+      "season": "summer",
+      "source_collection": "52-week challenge",
+      "source_week": 40,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "Liquid Gold",
+        "task": "Photograph light sparkling on water.",
+        "how_to": "Look for reflections of sun, lights, or architecture on a moving water surface (sea, pool, river). Photograph with a fast shutter speed to freeze shimmering light points like dancing diamonds on the water, creating a mood of pure summer lightness.",
+        "or_try": "Write a postcard from your favourite place by the water.",
+        "light_question": "Sea, pool, lake, or river—which element draws you in magnetically on vacation?",
+        "deep_question": "How well are you currently managing to flow with the waves of life instead of desperately fighting the current?",
+        "gratitude": [
+          "Refreshing/calming moment by/in water:",
+          "Visual highlight that caused wonder:",
+          "What was allowed to just wash away in the sand:"
+        ]
+      },
+      "de": {
+        "title": "Das flüssige Gold",
+        "task": "Fotografiere Licht, das auf dem Wasser glitzert.",
+        "how_to": "Suche nach Reflexionen von Sonne, Lichtern oder Architektur auf einer bewegten Wasseroberfläche (Meer, Pool, Fluss). Fotografiere mit einer kurzen Belichtungszeit, um die glitzernden Lichtpunkte wie tanzende Diamanten auf dem Wasser einzufrieren und eine Stimmung purer Sommer-Leichtigkeit zu erzeugen.",
+        "or_try": "Schreib eine Postkarte von deinem Lieblingsort am Wasser.",
+        "light_question": "Meer, Pool, See oder Fluss – welches Element zieht dich im Urlaub magisch an?",
+        "deep_question": "Wie gut schaffst du es aktuell, mit den Wellen des Lebens mitzufließen, anstatt krampfhaft gegen den Strom anzukämpfen?",
+        "gratitude": [
+          "Erfrischender/beruhigender Moment am Wasser:",
+          "Optisches Highlight, das staunen ließ:",
+          "Was durfte einfach im Sand verlaufen:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-20",
+      "number": 20,
+      "season": "summer",
+      "source_collection": "52-week challenge",
+      "source_week": 9,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Warmth of Connection",
+        "task": "Photograph two things that are very close together.",
+        "how_to": "Capture the deep, golden warmth of late summer by photographing the closeness between two elements—two hands almost touching, two intertwined branches, or your pet in the warm light. Use a warm white balance on your camera or a warm filter on your phone to visually emphasize cosy comfort.",
+        "or_try": "Write a short thank-you note to someone close to you.",
+        "light_question": "What is your absolute favourite late-summer ritual when the evenings slowly start turning cooler again?",
+        "deep_question": "Which person or which part of yourself would you like to build more closeness with over the coming days?",
+        "gratitude": [
+          "A heartfelt gesture you experienced:",
+          "Warming feeling of belonging:",
+          "A lovely conclusion to a summer day:"
+        ]
+      },
+      "de": {
+        "title": "Die Wärme der Verbindung",
+        "task": "Fotografiere zwei Dinge, die sich ganz nah sind.",
+        "how_to": "Fange die tiefe, goldene Wärme des Spätsommers ein, indem du die Nähe zwischen zwei Elementen fotografierst – zwei sich fast berührende Hände, zwei ineinander verschlungene Äste oder dein Haustier im warmen Licht. Nutze einen warmen Weißabgleich an deiner Kamera oder einen warmen Filter am Handy, um die gemütliche Geborgenheit visuell zu unterstreichen.",
+        "or_try": "Schreib ein kurzes Dankeschön an jemanden, der dir nahe ist.",
+        "light_question": "Was ist dein absolutes Lieblings-Spätsommer-Ritual, wenn die Abende langsam wieder kühler werden?",
+        "deep_question": "Zu welchem Menschen oder zu welchem Teil von dir selbst möchtest du in den nächsten Tagen wieder mehr Nähe aufbauen?",
+        "gratitude": [
+          "Eine herzliche Geste, die du erfahren hast:",
+          "Wärmendes Gefühl der Zugehörigkeit:",
+          "Ein schöner Abschluss eines Sommertages:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-21",
+      "number": 21,
+      "season": "autumn",
+      "source_collection": "52-week challenge",
+      "source_week": 10,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Disappearance of Shapes",
+        "task": "Photograph trees or houses disappearing into the fog.",
+        "how_to": "Take advantage of the early morning hours of a foggy autumn landscape to photograph how familiar silhouettes of trees or houses sink into soft grey. Deliberately forgo strong contrasts and capture the soft, mystical atmosphere by slightly increasing exposure so the fog looks bright rather than dirty.",
+        "or_try": "Write a tiny story that begins in the fog.",
+        "light_question": "Which hot drink is your official kickoff into the cosy season?",
+        "deep_question": "Which chapter of life or habit is currently coming to a gentle end, and how difficult is it for you to let go?",
+        "gratitude": [
+          "Peaceful moment in morning stillness:",
+          "What you successfully managed to leave behind:",
+          "A warming blanket/jacket you were grateful for:"
+        ]
+      },
+      "de": {
+        "title": "Das Verschwinden der Formen",
+        "task": "Fotografiere Bäume oder Häuser, die im Nebel verschwinden.",
+        "how_to": "Nutze die frühen Morgenstunden einer nebligen Herbstlandschaft, um zu fotografieren, wie vertraute Silhouetten von Bäumen oder Häusern im sanften Grau versinken. Verzichte bewusst auf starke Kontraste und fange die weiche, mystische Stimmung ein, indem du die Belichtung leicht anhebst, damit der Nebel strahlend und nicht schmutzig wirkt.",
+        "or_try": "Schreib eine Mini-Geschichte, die im Nebel beginnt.",
+        "light_question": "Welches Heißgetränk ist dein offizieller Startschuss in die gemütliche Kuschelsaison?",
+        "deep_question": "Welcher Lebensabschnitt oder welche Gewohnheit geht gerade sanft zu Ende, und wie schwer fällt dir das Loslassen?",
+        "gratitude": [
+          "Friedlicher Moment in morgendlicher Stille:",
+          "Was konntest du erfolgreich hinter dir lassen:",
+          "Eine wärmende Decke/Jacke, für die du dankbar warst:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-22",
+      "number": 22,
+      "season": "autumn",
+      "source_collection": "52-week challenge",
+      "source_week": 11,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Relief of Time",
+        "task": "Photograph a leaf or some bark so close you can see every line.",
+        "how_to": "Look for dried leaves with prominent veins, rough pumpkins, or cracked tree bark. Photograph as close as possible and use soft autumn side lighting to three-dimensionally highlight every single fold and structure like a map of life.",
+        "or_try": "Make a pencil rubbing of a leaf or some bark.",
+        "light_question": "If you were an autumn vegetable—would you be a colourful pumpkin or an earthy potato?",
+        "deep_question": "Which of your past life experiences has shaped you the most and made you the strong person you are today?",
+        "gratitude": [
+          "A valuable lesson you learned:",
+          "A tactile experience that felt good:",
+          "Something old/familiar that offered safety:"
+        ]
+      },
+      "de": {
+        "title": "Das Relief der Zeit",
+        "task": "Fotografiere ein Blatt oder eine Rinde so nah, dass du jede Linie siehst.",
+        "how_to": "Suche nach getrockneten Blättern mit ausgeprägten Adern, rauem Kürbis oder rissiger Baumrinde. Fotografiere so nah wie möglich und nutze das sanfte Herbstlicht von der Seite, um jede einzelne Falte und Struktur wie eine Landkarte des Lebens plastisch hervorzuheben.",
+        "or_try": "Mach mit einem Bleistift eine Frottage von einem Blatt oder einer Rinde.",
+        "light_question": "Wenn du ein herbstliches Gemüse wärst – wärst du eher ein farbenfroher Kürbis oder eine erdige Kartoffel?",
+        "deep_question": "Welche deiner bisherigen Lebenserfahrungen hat dich am meisten geprägt und dich zu der starken Persönlichkeit gemacht, die du heute bist?",
+        "gratitude": [
+          "Eine wertvolle Lektion, die du gelernt hast:",
+          "Ein haptisches Erlebnis, das sich gut anfühlt:",
+          "Etwas Altes/Vertrautes, das Sicherheit schenkte:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-23",
+      "number": 23,
+      "season": "autumn",
+      "source_collection": "52-week challenge",
+      "source_week": 12,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Last Great Glow",
+        "task": "Find the brightest autumn leaf and photograph it.",
+        "how_to": "Go hunting for the most intense orange or deep red of falling autumn leaves against an ideally contrasting grey or blue background. Use your camera's colour saturation or your phone's vivid mode to celebrate the flaming vitality of nature just before hibernation.",
+        "or_try": "Press a colourful leaf and stick it in.",
+        "light_question": "Crafting chestnut figures or kicking through leaf piles—what was your favourite autumn childhood ritual?",
+        "deep_question": "What currently makes your heart truly light up, and are you giving this passion enough room?",
+        "gratitude": [
+          "Which visual pop of colour saved your day:",
+          "A joyful encounter that brought life:",
+          "One thing you are hugely looking forward to:"
+        ]
+      },
+      "de": {
+        "title": "Das letzte große Leuchten",
+        "task": "Finde das leuchtendste Herbstblatt und fotografiere es.",
+        "how_to": "Gehe auf die Jagd nach dem intensivsten Orange oder Tiefrot des fallenden Herbstlaubes gegen einen idealerweise kontrastierenden, grauen oder blauen Hintergrund. Nutze die Farbsättigung deiner Kamera oder den lebendigen Modus deines Handys, um die flammende Vitalität der Natur kurz vor dem Winterschlaf zu zelebrieren.",
+        "or_try": "Press ein buntes Blatt und kleb es ein.",
+        "light_question": "Kastanienmännchen basteln oder durch Laubhaufen kicken – was war dein liebstes Kindheitsritual im Herbst?",
+        "deep_question": "Was bringt dein Herz aktuell so richtig zum Leuchten, und gibst du dieser Leidenschaft genug Raum?",
+        "gratitude": [
+          "Welcher visuelle Farbtupfer rettete deinen Tag:",
+          "Eine freudige Begegnung, die Leben brachte:",
+          "Eine Sache, auf die du dich riesig freust:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-24",
+      "number": 24,
+      "season": "autumn",
+      "source_collection": "52-week challenge",
+      "source_week": 13,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Look Within",
+        "task": "Photograph your home through a frame, like an open door.",
+        "how_to": "Photograph a scene in your home through a natural frame—such as through an open door, between two houseplants, or reflected in a windowpane. This intentional tunnel vision radically directs attention to the essential and creates an intimate, protected atmosphere.",
+        "or_try": "Draw the view from your favourite window.",
+        "light_question": "Which book, game, or series is at the top of your list for rainy Sundays?",
+        "deep_question": "When you listen deep inside yourself—what is the most important message your soul wants to tell you right now?",
+        "gratitude": [
+          "A cosy sanctuary with a sense of security:",
+          "Deep insight while thinking/journaling:",
+          "What you forgave yourself for:"
+        ]
+      },
+      "de": {
+        "title": "Der Blick nach innen",
+        "task": "Fotografiere dein Zuhause durch einen Rahmen, zum Beispiel eine offene Tür.",
+        "how_to": "Fotografiere eine Szene in deiner Wohnung durch einen natürlichen Rahmen hindurch – zum Beispiel durch eine geöffnete Tür, zwischen zwei Zimmerpflanzen hindurch oder gespiegelt in einer Fensterscheibe. Dieser bewusste Tunnelblick lenkt die Aufmerksamkeit radikal auf das Wesentliche und erzeugt eine intime, geschützte Atmosphäre.",
+        "or_try": "Zeichne den Blick aus deinem Lieblingsfenster.",
+        "light_question": "Welches Buch, welches Spiel oder welche Serie steht ganz oben auf deiner Liste für verregnete Sonntage?",
+        "deep_question": "Wenn du tief in dein Inneres lauschst – was ist die wichtigste Botschaft, die deine Seele dir gerade mitteilen möchte?",
+        "gratitude": [
+          "Ein gemütlicher Rückzugsort mit Sicherheitsgefühl:",
+          "Tiefe Erkenntnis beim Nachdenken/Journaling:",
+          "Was hast du dir diese Woche verziehen:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-25",
+      "number": 25,
+      "season": "autumn",
+      "source_collection": "52-week challenge",
+      "source_week": 15,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Set Table of Life",
+        "task": "Gather small autumn treasures and photograph them from above.",
+        "how_to": "Arrange a small collection of autumn treasures—nuts, apples, a cup of tea, or your notes—on a rustic surface. Photograph from directly above (flat lay perspective) and ensure the composition looks harmonious and rich to visually convey the feeling of abundance.",
+        "or_try": "Make a list of this year’s small treasures.",
+        "light_question": "Which autumn comfort food would you get out of bed for in the middle of the night?",
+        "deep_question": "Looking back at the year so far: What “harvest” in the form of successes, friendships, or insights can you reap now?",
+        "gratitude": [
+          "Three things experienced as pure luxury::",
+          "A person who actively helped out:",
+          "What went better than expected:"
+        ]
+      },
+      "de": {
+        "title": "Der gedeckte Tisch des Lebens",
+        "task": "Leg kleine Herbstschätze zusammen und fotografiere sie von oben.",
+        "how_to": "Inszeniere eine kleine Ansammlung von herbstlichen Schätzen – Nüsse, Äpfel, eine Tasse Tee oder deine Notizen – auf einer rustikalen Oberfläche. Fotografiere von oben herab (Flatlay-Perspektive) und achte darauf, dass die Komposition harmonisch und reichhaltig wirkt, um das Gefühl von Fülle visuell zu transportieren.",
+        "or_try": "Schreib eine Liste mit den kleinen Schätzen dieses Jahres.",
+        "light_question": "Für welches herbstliche Comfort-Food würdest du nachts aufstehen?",
+        "deep_question": "Wenn du auf das bisherige Jahr zurückblickst: Welche „Ernte“ in Form von Erfolgen, Freundschaften oder Erkenntnissen darfst du jetzt einfahren?",
+        "gratitude": [
+          "Drei Dinge als puren Luxus empfunden::",
+          "Eine Person, die tatkräftig geholfen hat:",
+          "Was lief besser als gedacht:"
+        ]
+      }
+    },
+    {
+      "task_id": "aon-26",
+      "number": 26,
+      "season": "autumn",
+      "source_collection": "52-week challenge",
+      "source_week": 21,
+      "content_type": "photo_or_text",
+      "en": {
+        "title": "The Sea of Lights",
+        "task": "Photograph lights out of focus until they turn into glowing circles.",
+        "how_to": "Set your digital camera to manual focus and turn it completely out of focus, or use a string of lights right in front of your phone lens to transform light sources into large, softly blurred circles of light (bokeh). Let the motif melt into an abstract, warm dance of light breathing pure festive mood.",
+        "or_try": "Write a wish for the people you love.",
+        "light_question": "What is your quirkiest or sweetest tradition surrounding the winter holidays?",
+        "deep_question": "To which people do you currently feel the deepest connection, and how can you show them how important they are to you?",
+        "gratitude": [
+          "Heartfelt laughter or a warm hug:",
+          "Who sent you a sweet message:",
+          "A shining moment in the dark:"
+        ]
+      },
+      "de": {
+        "title": "Das Meer aus Lichtern",
+        "task": "Fotografiere Lichter ganz unscharf, bis sie zu leuchtenden Kreisen werden.",
+        "how_to": "Stelle deine Digitalkamera auf manuellen Fokus und drehe ihn komplett unscharf, oder nutze eine Lichterkette ganz nah vor der Handylinse, um Lichtquellen in große, weich verschwommene Leuchtscheiben (Bokeh) zu verwandeln. Lass das Motiv zu einem abstrakten, warmen Lichtertanz verschmelzen, der pure Festtagsstimmung atmet.",
+        "or_try": "Schreib einen Wunsch für die Menschen, die du liebst.",
+        "light_question": "Was ist deine skurrilste oder schönste Tradition rund um die Winter-Festtage?",
+        "deep_question": "Zu welchen Menschen spürst du gerade die tiefste Verbundenheit, und wie kannst du ihnen zeigen, wie wichtig sie dir sind?",
+        "gratitude": [
+          "Herzliches Lachen oder eine Umarmung:",
+          "Wer schickte eine liebe Nachricht:",
+          "Ein strahlender Moment im Dunkeln:"
+        ]
+      }
+    }
+  ]
+}
